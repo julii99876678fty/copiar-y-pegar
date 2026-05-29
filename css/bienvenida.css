@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #001f8f,
+        #0044ff,
+        #00b7ff
+    );
+
+    position:relative;
+}
+/* Decoraciones fondo */
+
+
+.contenedor{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.tarjeta{
+
+    background:white;
+
+    width:500px;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+    box-shadow:
+    0px 0px 30px rgba(0,0,0,0.4);
+
+    animation:entrada 1s;
+
+    position:relative;
+
+    border:6px solid #ffffff;
+}
+
+@keyframes entrada{
+
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.estrellas{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+}
+
+h1{
+
+    color:#002ea6;
+
+    margin-bottom:25px;
+
+    font-size:45px;
+
+    text-shadow:3px 3px 0px #ffd000;
+}
+#avatarGrande{
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    border:6px solid #ff6600;
+
+    margin-bottom:30px;
+
+    object-fit:cover;
+}
+
+button{
+
+    background:
+    linear-gradient(
+        45deg,
+        #ff7b00,
+        #ffb300
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:18px 35px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-bottom:20px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+button:hover{
+    transform:scale(1.05);
+    background:#ff8533;
+}
+
+/* Botón enlace */
+
+.btn-basico{
+
+    display:block;
+
+    margin-top:10px;
+
+    text-decoration:none;
+
+    color:black;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btn-basico:hover{
+
+    color:#ff6600;
+
+    transform:scale(1.05);
+}
+/* Decoraciones flotantes */
+
+.decoracion{
+
+    position:absolute;
+
+    font-weight:bold;
+
+    animation:flotar 4s infinite ease-in-out;
+
+    user-select:none;
+}
+
+/* Números */
+
+.num1{
+    top:5%;
+    left:5%;
+    font-size:90px;
+    color:#ffe600;
+}
+
+.num2{
+    top:10%;
+    right:8%;
+    font-size:100px;
+    color:#7dff00;
+}
+
+.num3{
+    bottom:10%;
+    left:8%;
+    font-size:110px;
+    color:#ff7b00;
+}
+
+.num4{
+    top:40%;
+    left:3%;
+    font-size:95px;
+    color:#ff00aa;
+}
+
+.num5{
+    bottom:5%;
+    right:5%;
+    font-size:120px;
+    color:#00d9ff;
+}
+
+.num6{
+    bottom:15%;
+    right:20%;
+    font-size:90px;
+    color:#bb00ff;
+}
+
+/* Símbolos */
+
+.suma{
+    top:30%;
+    right:5%;
+    font-size:100px;
+    color:#00ff95;
+}
+
+.resta{
+    top:55%;
+    right:10%;
+    font-size:100px;
+    color:#ffffff;
+}
+
+.multi{
+    top:20%;
+    left:20%;
+    font-size:90px;
+    color:#ff4d4d;
+}
+
+.division{
+    top:45%;
+    right:18%;
+    font-size:100px;
+    color:#ffd000;
+}
+
+/* Estrellas */
+
+.estrella1{
+    top:8%;
+    left:45%;
+    font-size:50px;
+}
+
+.estrella2{
+    bottom:12%;
+    left:40%;
+    font-size:50px;
+}
+
+.estrella3{
+    top:70%;
+    right:35%;
+    font-size:50px;
+}
+
+/* Animación */
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
